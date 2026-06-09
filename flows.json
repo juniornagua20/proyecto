@@ -15,6 +15,14 @@
         "env": []
     },
     {
+        "id": "23ff2df224c26edc",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "df5f9b773753a7b3",
         "type": "group",
         "z": "3266ba3fce24c75d",
@@ -1737,5 +1745,50 @@
         "wires": [
             []
         ]
+    },
+    {
+        "id": "85a2f09fcef8ec14",
+        "type": "inject",
+        "z": "23ff2df224c26edc",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 240,
+        "y": 120,
+        "wires": [
+            [
+                "be736274d93278c4"
+            ]
+        ]
+    },
+    {
+        "id": "be736274d93278c4",
+        "type": "debug",
+        "z": "23ff2df224c26edc",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 120,
+        "wires": []
     }
 ]
