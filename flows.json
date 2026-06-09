@@ -1,0 +1,1741 @@
+[
+    {
+        "id": "3266ba3fce24c75d",
+        "type": "tab",
+        "label": "ClienteSensor",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "fbb6ae7fdeea3cc5",
+        "type": "tab",
+        "label": "ClienteDashboard",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "df5f9b773753a7b3",
+        "type": "group",
+        "z": "3266ba3fce24c75d",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "f54f11c4646833fa",
+            "087fb3cbc25da9a3",
+            "e53be37804a11d75",
+            "a9bc099de3b28fcb"
+        ],
+        "x": 94,
+        "y": 159,
+        "w": 912,
+        "h": 142
+    },
+    {
+        "id": "7862eff8c51322c8",
+        "type": "group",
+        "z": "3266ba3fce24c75d",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "49ffbcd96995b200",
+            "599b2290eebc2a01",
+            "0ddfd21a87dda3d9",
+            "ae149574f6cc2c3d",
+            "73da4095d5df65a3",
+            "90ae2707412119c2",
+            "3e5f7c25fc32095f",
+            "0a76a30a45fe7ba2",
+            "949d2bf4f7bf09ef"
+        ],
+        "x": 94,
+        "y": 299,
+        "w": 912,
+        "h": 242
+    },
+    {
+        "id": "7ff0214ed86e52d6",
+        "type": "group",
+        "z": "3266ba3fce24c75d",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "c88a6d9be4c94216",
+            "59d5f37bd6583dfd",
+            "753ebd659a17a708",
+            "643e3b39c4e7fcbc"
+        ],
+        "x": 94,
+        "y": 559,
+        "w": 912,
+        "h": 82
+    },
+    {
+        "id": "f1d1ac940e8a72dd",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "96ee720176f30746",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "a15c232f0e4ef30f",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "f6f730790ef60905",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#9c9c9c",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "afcd656a049d751f",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#949494",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "6fee3ea67c26cc99",
+        "type": "ui-page",
+        "name": "Dashboard_2.0",
+        "ui": "f1d1ac940e8a72dd",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "f6f730790ef60905",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "e2f2ecd4c8403c21",
+        "type": "ui-page",
+        "name": "PRACTICA-MQTT",
+        "ui": "f1d1ac940e8a72dd",
+        "path": "/page5",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "afcd656a049d751f",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "9cf50522b1ab9667",
+        "type": "ui-page",
+        "name": "PRACTICA-APIREST",
+        "ui": "f1d1ac940e8a72dd",
+        "path": "/page6",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "afcd656a049d751f",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 4,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "f9430e87f05c362e",
+        "type": "ui-page",
+        "name": "Markdown",
+        "ui": "f1d1ac940e8a72dd",
+        "path": "/page4",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "f6f730790ef60905",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "bef327ee8730ded3",
+        "type": "ui-group",
+        "name": "Ejer 1",
+        "page": "6fee3ea67c26cc99",
+        "width": 3,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e2c19274c4c364c5",
+        "type": "ui-group",
+        "name": "Ejer 1",
+        "page": "6fee3ea67c26cc99",
+        "width": 3,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "906ed3c63db15384",
+        "type": "ui-group",
+        "name": "Ejercicio3",
+        "page": "6fee3ea67c26cc99",
+        "width": 4,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "623b88bb1d5f1e11",
+        "type": "ui-group",
+        "name": "Ejer 2",
+        "page": "6fee3ea67c26cc99",
+        "width": 2,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e2b23345b2cea08a",
+        "type": "ui-group",
+        "name": "Temperatura",
+        "page": "e2f2ecd4c8403c21",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "7be1b1b8b77b9481",
+        "type": "ui-group",
+        "name": "Alertas",
+        "page": "e2f2ecd4c8403c21",
+        "width": 4,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "3f498f3e8a389480",
+        "type": "ui-group",
+        "name": "Rest",
+        "page": "9cf50522b1ab9667",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a215d2f35635ad38",
+        "type": "ui-group",
+        "name": "Weather Stack",
+        "page": "9cf50522b1ab9667",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6da4d5fd8ada25dd",
+        "type": "ui-group",
+        "name": "Laboratorios",
+        "page": "f9430e87f05c362e",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "dc64880feda31722",
+        "type": "mqtt-broker",
+        "name": "Mosquitto",
+        "broker": "127.0.0.1",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "4fe09a0ca28fe1cf",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "6cbdd1cdfdd8360b",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#26296d",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#26296d",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#26296d",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#3a3ea6",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#26296d",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "75163f00ec08d115",
+        "type": "ui_tab",
+        "name": "ControlVacunas",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "b1bbdd938236342b",
+        "type": "ui_group",
+        "name": "Puerta",
+        "tab": "75163f00ec08d115",
+        "order": 2,
+        "disp": true,
+        "width": "9",
+        "collapse": false,
+        "className": "puerta-hidden ocultar-borde"
+    },
+    {
+        "id": "mqtt_broker_hivemq_agro",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public Broker",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b033ef133f313946",
+        "type": "ui_group",
+        "name": "Dashboard",
+        "tab": "75163f00ec08d115",
+        "order": 1,
+        "disp": false,
+        "width": "24",
+        "collapse": false,
+        "className": "ocultar-borde"
+    },
+    {
+        "id": "49ffbcd96995b200",
+        "type": "random",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "Temperatura (°C)",
+        "low": "2",
+        "high": "8",
+        "inte": "true",
+        "property": "payload",
+        "x": 890,
+        "y": 440,
+        "wires": [
+            [
+                "7795b6ceb8287bf1"
+            ]
+        ]
+    },
+    {
+        "id": "f54f11c4646833fa",
+        "type": "trigger",
+        "z": "3266ba3fce24c75d",
+        "g": "df5f9b773753a7b3",
+        "name": "Puerta abierta - 30s",
+        "op1": "",
+        "op2": "",
+        "op1type": "nul",
+        "op2type": "str",
+        "duration": "30",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "onlymonika",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 550,
+        "y": 260,
+        "wires": [
+            [
+                "087fb3cbc25da9a3"
+            ]
+        ]
+    },
+    {
+        "id": "599b2290eebc2a01",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "Cancelar timer",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "onlymonika",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 540,
+        "y": 340,
+        "wires": [
+            [
+                "0ddfd21a87dda3d9",
+                "f54f11c4646833fa"
+            ]
+        ]
+    },
+    {
+        "id": "0ddfd21a87dda3d9",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "Reset mensaje puerta",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Puerta cerrada",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "green",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 880,
+        "y": 340,
+        "wires": [
+            [
+                "04e52e459d0846f0"
+            ]
+        ]
+    },
+    {
+        "id": "087fb3cbc25da9a3",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "df5f9b773753a7b3",
+        "name": "Alarma puerta abierta",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "🚪 Puerta abierta >30s",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "red",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 880,
+        "y": 260,
+        "wires": [
+            [
+                "04e52e459d0846f0"
+            ]
+        ]
+    },
+    {
+        "id": "9e7941e77b0bac78",
+        "type": "comment",
+        "z": "3266ba3fce24c75d",
+        "name": "Proyecto Control de Vacunas",
+        "info": "Simula nevera de vacunas. Temperatura y puerta. Alarmas si temp <2 o >8, o puerta abierta >30s. Dashboard elegante.",
+        "x": 150,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "e53be37804a11d75",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "df5f9b773753a7b3",
+        "name": "Puerta abierta",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Puerta abierta",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "red",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 860,
+        "y": 200,
+        "wires": [
+            [
+                "04e52e459d0846f0"
+            ]
+        ]
+    },
+    {
+        "id": "c88a6d9be4c94216",
+        "type": "random",
+        "z": "3266ba3fce24c75d",
+        "g": "7ff0214ed86e52d6",
+        "name": "Temperatura (°C)",
+        "low": "-5",
+        "high": "-2",
+        "inte": "true",
+        "property": "payload",
+        "x": 890,
+        "y": 600,
+        "wires": [
+            [
+                "7795b6ceb8287bf1"
+            ]
+        ]
+    },
+    {
+        "id": "ae149574f6cc2c3d",
+        "type": "random",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "Temperatura (°C)",
+        "low": "10",
+        "high": "22",
+        "inte": "true",
+        "property": "payload",
+        "x": 890,
+        "y": 500,
+        "wires": [
+            [
+                "7795b6ceb8287bf1"
+            ]
+        ]
+    },
+    {
+        "id": "73da4095d5df65a3",
+        "type": "trigger",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "RepetidorCerrado",
+        "op1": "",
+        "op2": "0",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "-5",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "reset",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 670,
+        "y": 440,
+        "wires": [
+            [
+                "49ffbcd96995b200"
+            ]
+        ]
+    },
+    {
+        "id": "59d5f37bd6583dfd",
+        "type": "trigger",
+        "z": "3266ba3fce24c75d",
+        "g": "7ff0214ed86e52d6",
+        "name": "RepetidorError",
+        "op1": "",
+        "op2": "0",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "-5",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "reset",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 680,
+        "y": 600,
+        "wires": [
+            [
+                "c88a6d9be4c94216"
+            ]
+        ]
+    },
+    {
+        "id": "90ae2707412119c2",
+        "type": "trigger",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "RepetidorAbierto",
+        "op1": "",
+        "op2": "0",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "-5",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "reset",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 670,
+        "y": 500,
+        "wires": [
+            [
+                "ae149574f6cc2c3d"
+            ]
+        ]
+    },
+    {
+        "id": "753ebd659a17a708",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "7ff0214ed86e52d6",
+        "name": "DetenerRepetidores",
+        "rules": [
+            {
+                "t": "set",
+                "p": "reset",
+                "pt": "msg",
+                "to": "reset",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 600,
+        "wires": [
+            [
+                "90ae2707412119c2",
+                "73da4095d5df65a3"
+            ]
+        ]
+    },
+    {
+        "id": "3e5f7c25fc32095f",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "DetenerRepetidores",
+        "rules": [
+            {
+                "t": "set",
+                "p": "reset",
+                "pt": "msg",
+                "to": "reset",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 300,
+        "y": 500,
+        "wires": [
+            [
+                "59d5f37bd6583dfd",
+                "90ae2707412119c2"
+            ]
+        ]
+    },
+    {
+        "id": "7379081a6aa29299",
+        "type": "comment",
+        "z": "3266ba3fce24c75d",
+        "name": "Puerta abierta",
+        "info": "Si la puerta se mantiene abierta por más de 30 segundo se realiza una alerta al usuario.",
+        "x": 890,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "b29cb4caebb65bde",
+        "type": "comment",
+        "z": "3266ba3fce24c75d",
+        "name": "Puerta cerrada",
+        "info": "La puerta cerradada implica que las vacunas se mantienen en correcta refrigeración.",
+        "x": 200,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "e42bc8a16d9f8796",
+        "type": "mqtt out",
+        "z": "3266ba3fce24c75d",
+        "name": "",
+        "topic": "ControlVacuna/Admin",
+        "qos": "1",
+        "retain": "true",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "4fe09a0ca28fe1cf",
+        "x": 1540,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "465fede43496b33a",
+        "type": "join",
+        "z": "3266ba3fce24c75d",
+        "name": "",
+        "mode": "custom",
+        "build": "object",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": false,
+        "timeout": "",
+        "count": "2",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1370,
+        "y": 340,
+        "wires": [
+            [
+                "e42bc8a16d9f8796",
+                "b56b43f18f032f32"
+            ]
+        ]
+    },
+    {
+        "id": "7795b6ceb8287bf1",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "name": "TemperaturaJSON",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "Temperatura",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1130,
+        "y": 500,
+        "wires": [
+            [
+                "465fede43496b33a"
+            ]
+        ]
+    },
+    {
+        "id": "93c98a10bfa2fcd0",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "name": "TemperaturaJSON",
+        "rules": [
+            {
+                "t": "set",
+                "p": "topic",
+                "pt": "msg",
+                "to": "MensajePuerta",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1250,
+        "y": 200,
+        "wires": [
+            [
+                "465fede43496b33a"
+            ]
+        ]
+    },
+    {
+        "id": "b56b43f18f032f32",
+        "type": "debug",
+        "z": "3266ba3fce24c75d",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1460,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "0a76a30a45fe7ba2",
+        "type": "change",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "DetenerRepetidores",
+        "rules": [
+            {
+                "t": "set",
+                "p": "reset",
+                "pt": "msg",
+                "to": "reset",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 300,
+        "y": 440,
+        "wires": [
+            [
+                "59d5f37bd6583dfd",
+                "73da4095d5df65a3"
+            ]
+        ]
+    },
+    {
+        "id": "04e52e459d0846f0",
+        "type": "trigger",
+        "z": "3266ba3fce24c75d",
+        "name": "RepetidorEstadoPuerta",
+        "op1": "",
+        "op2": "0",
+        "op1type": "pay",
+        "op2type": "str",
+        "duration": "-5",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "reset",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 1150,
+        "y": 260,
+        "wires": [
+            [
+                "93c98a10bfa2fcd0"
+            ]
+        ]
+    },
+    {
+        "id": "81a096eaff3f532b",
+        "type": "comment",
+        "z": "3266ba3fce24c75d",
+        "name": "Error",
+        "info": "Se simula un error por si la temperatura llega a salir de la temperatura adecuada.\nen este caso se simula una baja en la temperatura.",
+        "x": 170,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "a9bc099de3b28fcb",
+        "type": "ui_button",
+        "z": "3266ba3fce24c75d",
+        "g": "df5f9b773753a7b3",
+        "name": "",
+        "group": "b1bbdd938236342b",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "PuertaAbierta",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 200,
+        "y": 200,
+        "wires": [
+            [
+                "e53be37804a11d75",
+                "f54f11c4646833fa",
+                "90ae2707412119c2",
+                "0a76a30a45fe7ba2"
+            ]
+        ]
+    },
+    {
+        "id": "949d2bf4f7bf09ef",
+        "type": "ui_button",
+        "z": "3266ba3fce24c75d",
+        "g": "7862eff8c51322c8",
+        "name": "",
+        "group": "b1bbdd938236342b",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "label": "PuertaCerrada",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 200,
+        "y": 340,
+        "wires": [
+            [
+                "599b2290eebc2a01",
+                "73da4095d5df65a3",
+                "3e5f7c25fc32095f"
+            ]
+        ]
+    },
+    {
+        "id": "643e3b39c4e7fcbc",
+        "type": "ui_button",
+        "z": "3266ba3fce24c75d",
+        "g": "7ff0214ed86e52d6",
+        "name": "",
+        "group": "b1bbdd938236342b",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "SimularError",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 190,
+        "y": 600,
+        "wires": [
+            [
+                "0ddfd21a87dda3d9",
+                "59d5f37bd6583dfd",
+                "753ebd659a17a708"
+            ]
+        ]
+    },
+    {
+        "id": "4d0a1c92053509e3",
+        "type": "inject",
+        "z": "3266ba3fce24c75d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "949d2bf4f7bf09ef"
+            ]
+        ]
+    },
+    {
+        "id": "987f7cf7393f2577",
+        "type": "switch",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "Rango temperatura",
+        "property": "payload.Temperatura",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lt",
+                "v": "2",
+                "vt": "num"
+            },
+            {
+                "t": "btwn",
+                "v": "2",
+                "vt": "num",
+                "v2": "8",
+                "v2t": "num"
+            },
+            {
+                "t": "gt",
+                "v": "8",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 730,
+        "y": 220,
+        "wires": [
+            [
+                "3f763f5b525c0937"
+            ],
+            [
+                "e7d9d46a4fd0fbe0"
+            ],
+            [
+                "62dc3338950f9db5"
+            ]
+        ]
+    },
+    {
+        "id": "3f763f5b525c0937",
+        "type": "change",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "Alarma: Hipotermia",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mensaje_temp",
+                "pt": "msg",
+                "to": "❄️ Temperatura baja (<2°C)",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "blue",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 970,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e7d9d46a4fd0fbe0",
+        "type": "change",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "Temp normal",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mensaje_temp",
+                "pt": "msg",
+                "to": "✅ Temperatura correcta",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "green",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 950,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "62dc3338950f9db5",
+        "type": "change",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "Alarma: Fiebre",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mensaje_temp",
+                "pt": "msg",
+                "to": "🔥 Temperatura alta (>8°C)",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "ui_update.color",
+                "pt": "msg",
+                "to": "red",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 960,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "abc6e57061a74054",
+        "type": "change",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "",
+        "rules": [
+            {
+                "t": "move",
+                "p": "payload.Temperatura",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 770,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f2a0437edfae0be2",
+        "type": "mqtt in",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "",
+        "topic": "ControlVacuna/#",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4fe09a0ca28fe1cf",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 260,
+        "y": 320,
+        "wires": [
+            [
+                "987f7cf7393f2577",
+                "abc6e57061a74054",
+                "01cd0e9d807b960e",
+                "0c862019d143d95a",
+                "4780c403b65eb241"
+            ]
+        ]
+    },
+    {
+        "id": "01cd0e9d807b960e",
+        "type": "change",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "PuertaAbierta?",
+        "rules": [
+            {
+                "t": "change",
+                "p": "payload.MensajePuerta",
+                "pt": "msg",
+                "from": "🚪 Puerta abierta >30s",
+                "fromt": "str",
+                "to": "Puerta abierta",
+                "tot": "str"
+            },
+            {
+                "t": "move",
+                "p": "payload.MensajePuerta",
+                "pt": "msg",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 720,
+        "y": 400,
+        "wires": [
+            [
+                "56c93521a5c48142"
+            ]
+        ]
+    },
+    {
+        "id": "4780c403b65eb241",
+        "type": "debug",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "56c93521a5c48142",
+        "type": "ui_led",
+        "z": "fbb6ae7fdeea3cc5",
+        "order": 1,
+        "group": "b1bbdd938236342b",
+        "width": 0,
+        "height": 0,
+        "label": "",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "Puerta cerrada",
+                "valueType": "str"
+            },
+            {
+                "color": "#008000",
+                "value": "Puerta abierta",
+                "valueType": "str"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 910,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "0c862019d143d95a",
+        "type": "function",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "function 1",
+        "func": "// --- Leer el mensaje de puerta ---\nlet raw = msg.payload.MensajePuerta || \"\";\nlet nuevoEstado = \"\";\nif (raw.includes(\"abierta\")) nuevoEstado = \"abierta\";\nelse if (raw.includes(\"cerrada\")) nuevoEstado = \"cerrada\";\nelse return msg; // No es mensaje de puerta\n\n// --- Variables de flujo ---\nlet ahora = Date.now();\nlet unaHoraAtras = ahora - 3600000; // 1 hora en milisegundos\n\n// Historial de eventos: guardamos cada evento con timestamp y tipo\nlet historial = flow.get(\"historial\") || [];\n// Añadir el nuevo evento\nhistorial.push({ timestamp: ahora, tipo: nuevoEstado });\n// Eliminar eventos más antiguos de 1 hora\nhistorial = historial.filter(e => e.timestamp > unaHoraAtras);\nflow.set(\"historial\", historial);\n\n// --- Calcular aperturas y cierres en la última hora ---\nlet aperturasHora = historial.filter(e => e.tipo === \"abierta\").length;\nlet cierresHora = historial.filter(e => e.tipo === \"cerrada\").length;\n\n// --- Calcular tiempo promedio de apertura (basado en pares abierta/cerrada dentro de la hora) ---\n// Necesitamos emparejar aperturas con cierres. Una forma simple: buscar cierres que tengan una apertura previa.\nlet aperturasList = historial.filter(e => e.tipo === \"abierta\").map(e => e.timestamp);\nlet cierresList = historial.filter(e => e.tipo === \"cerrada\").map(e => e.timestamp);\nlet tiempos = [];\nfor (let cierre of cierresList) {\n    // buscar la apertura más cercana anterior a este cierre\n    let aperturaPrevia = aperturasList.filter(a => a < cierre).pop();\n    if (aperturaPrevia) {\n        let diff = (cierre - aperturaPrevia) / 1000; // segundos\n        tiempos.push(diff);\n    }\n}\nlet promedioApertura = tiempos.length > 0 ? (tiempos.reduce((a,b)=>a+b,0)/tiempos.length).toFixed(1) : 0;\n\n// --- También mantener totales acumulados (opcional) ---\nlet aperturasTotales = flow.get(\"aperturas_totales\") || 0;\nlet cierresTotales = flow.get(\"cierres_totales\") || 0;\n// Detectar cambio de estado para incrementar totales\nlet estadoAnterior = flow.get(\"estado_anterior\") || \"\";\nif (estadoAnterior === \"cerrada\" && nuevoEstado === \"abierta\") {\n    aperturasTotales++;\n    flow.set(\"aperturas_totales\", aperturasTotales);\n} else if (estadoAnterior === \"abierta\" && nuevoEstado === \"cerrada\") {\n    cierresTotales++;\n    flow.set(\"cierres_totales\", cierresTotales);\n}\nflow.set(\"estado_anterior\", nuevoEstado);\n\n// --- Construir mensaje para el gráfico de barras (3 series) ---\n// Series: Aperturas (última hora), Cierres (última hora), Promedio apertura (segundos)\nmsg = {\n    payload: [{\n        \"series\": [\"Aperturas (1h)\", \"Cierres (1h)\", \"Promedio abierto (s)\"],\n        \"data\": [[aperturasHora], [cierresHora], [parseFloat(promedioApertura)]],\n        \"labels\": [\"Estadísticas\"]\n    }]\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a72712af0df8c0ca",
+        "type": "mqtt in",
+        "z": "fbb6ae7fdeea3cc5",
+        "name": "MQTT → Dashboard Premium",
+        "topic": "ControlVacuna/Admin",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "4fe09a0ca28fe1cf",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 620,
+        "y": 300,
+        "wires": [
+            [
+                "3c96fbec6d744e30"
+            ]
+        ]
+    },
+    {
+        "id": "3c96fbec6d744e30",
+        "type": "ui_template",
+        "z": "fbb6ae7fdeea3cc5",
+        "group": "b033ef133f313946",
+        "name": "Dashboard ControlVacunas Premium",
+        "order": 1,
+        "width": "24",
+        "height": "11",
+        "format": "<link href=\"https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Orbitron:wght@700;900&display=swap\" rel=\"stylesheet\">\n<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css\">\n<style>\n.ocultar-borde,\n.ocultar-borde md-card,\n.ocultar-borde md-card-content,\n.ocultar-borde .nr-dashboard-cardcontainer,\n.ocultar-borde .nr-dashboard-widgetcontainer {\n    background: #020917 !important;\n    background-color: #020917 !important;\n    border: none !important;\n    box-shadow: none !important;\n    outline: none !important;\n}\n  .puerta-hidden {\n    background: #020917 !important;\n    background-color: #020917 !important;\n    border: none !important;\n    box-shadow: none !important;\n}\n.puerta-hidden md-card,\n.puerta-hidden md-card-content,\n.puerta-hidden .nr-dashboard-cardcontainer {\n    background: #020917 !important;\n    border: none !important;\n    box-shadow: none !important;\n}\n  .nr-dashboard-theme .nr-dashboard-group-title {\n    display: none !important;\n}\n.nr-dashboard-theme .nr-widget-background,\n.nr-dashboard-theme .nr-dashboard-group,\n.nr-dashboard-theme .nr-dashboard-group > div,\n.nr-dashboard-theme .nr-dashboard-group md-card,\n.nr-dashboard-theme .nr-dashboard-group md-card-content,\n.nr-dashboard-theme .nr-dashboard-group .nr-dashboard-cardcontainer,\n.nr-dashboard-theme .nr-dashboard-group .nr-dashboard-widget,\n.nr-dashboard-theme .nr-dashboard-group .nr-dashboard-widgetcontainer,\n.nr-dashboard-theme .layout-align-start-stretch,\n.nr-dashboard-theme .flex-100 {\n    background: #020917 !important;\n    background-color: #020917 !important;\n    border-color: #020917 !important;\n    box-shadow: none !important;\n    border: none !important;\n}\n.nr-dashboard-theme .nr-dashboard-group .nr-dashboard-group-title,\n.nr-dashboard-theme .nr-dashboard-group,\n.nr-dashboard-theme .nr-dashboard-group > div,\n.nr-dashboard-theme md-card.nr-dashboard-group {\n    background: #020917 !important;\n    border-color: #020917 !important;\n    box-shadow: none !important;\n    color: #020917 !important;\n}\n.nr-dashboard-theme .nr-dashboard-cardcontainer{background:transparent !important;border:none !important;box-shadow:none !important}\n.nr-dashboard-theme md-card{background:transparent !important;border:none !important;box-shadow:none !important;margin:0 !important}\n.nr-dashboard-cardtitle{display:none !important}\n.nr-dashboard-theme .nr-dashboard-widget{background:transparent !important;border:none !important}\n.nr-dashboard-theme .nr-dashboard-template{background:transparent !important;border:none !important}\nmd-card-content{padding:0 !important;margin:0 !important;background:transparent !important}\n.nr-dashboard-theme .nr-dashboard-group{background:transparent !important}\nhtml,body{overflow-x:hidden !important}\n.nr-dashboard-theme md-content{background:#020917 !important;overflow-x:hidden !important}\n.nr-dashboard-theme .nr-dashboard-container{width:100% !important;max-width:none !important;margin-left:auto !important;margin-right:auto !important;overflow-x:hidden !important}\n.nr-dashboard-theme md-card{background:transparent !important;box-shadow:none !important;overflow:visible !important}\n.nr-dashboard-template{padding:0 !important;overflow:visible !important}\n.nr-dashboard-theme .nr-dashboard-scroll{background:#020917 !important}\nmd-card,md-card-content{background:transparent !important;border:none !important;box-shadow:none !important;padding:0 !important;margin:0 !important}\n\n:root{--bg:#020917;--card:rgba(5,15,38,0.88);--inset:rgba(0,0,0,0.38);--cold:#38bdf8;--cold2:#0ea5e9;--cold3:#0284c7;--ok:#4ade80;--warn:#fbbf24;--danger:#f87171;--text:#e2f0ff;--muted:#7da9c4;--dim:#2e5068;--bord:rgba(56,189,248,0.18);--bhi:rgba(56,189,248,0.5)}\n\n.cv{font-family:'Space Grotesk',sans-serif;color:var(--text);background:radial-gradient(ellipse 65% 45% at 10% 0%,rgba(14,165,233,.18),transparent 55%),radial-gradient(ellipse 45% 35% at 90% 100%,rgba(56,189,248,.09),transparent 50%),linear-gradient(160deg,#020917,#030c1e 55%,#020917);min-height:auto;padding:20px;box-sizing:border-box}\n.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}\n.cv-card{background:var(--card);border:1px solid var(--bord);border-radius:24px;overflow:hidden;backdrop-filter:blur(18px);box-shadow:0 4px 40px rgba(0,0,0,.6),0 0 0 0.5px var(--bord);transition:border-color .25s,box-shadow .25s,transform .2s;position:relative;min-height:320px}\n.cv-card::before{content:\"\";display:block;height:1px;background:linear-gradient(90deg,transparent,var(--cold2) 30%,var(--cold) 50%,var(--cold2) 70%,transparent)}\n.cv-card:hover{border-color:var(--bhi);box-shadow:0 4px 40px rgba(0,0,0,.6),0 0 28px rgba(56,189,248,.13);transform:translateY(-2px)}\n.cv-title{font-family:'Orbitron',monospace;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--cold);padding:18px 24px 16px;border-bottom:1px solid var(--bord)}\n.cv-body{padding:20px 24px 24px}\n.cv-temp-big{display:flex;align-items:baseline;gap:8px;padding:28px 24px 12px}\n.cv-temp-num{font-family:'Orbitron',monospace;font-size:96px;font-weight:900;line-height:1;color:var(--cold);transition:color .4s}\n.cv-temp-unit{font-size:32px;color:var(--muted)}\n.cv-row{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-radius:14px;background:var(--inset);border:1px solid rgba(56,189,248,.07);margin-bottom:10px;font-size:15px}\n.cv-row-label{color:var(--muted);display:flex;align-items:center;gap:8px}\n.cv-row-label i{color:var(--cold);font-size:14px}\n.cv-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px}\n.cv-badge-ok{color:var(--ok);background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.35)}\n.cv-badge-warn{color:var(--warn);background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.35)}\n.cv-badge-danger{color:var(--danger);background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.35)}\n.cv-dot{width:7px;height:7px;border-radius:50%;background:currentColor;animation:cvp 1.6s infinite}\n@keyframes cvp{0%{box-shadow:0 0 0 0 currentColor}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}\n.cv-door-display{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:36px 16px;gap:16px}\n.cv-door-icon{width:110px;height:110px;border-radius:28px;display:grid;place-items:center;font-size:52px;border:1px solid var(--bord);background:var(--inset);transition:.3s}\n.cv-door-icon.open{color:var(--warn);border-color:rgba(251,191,36,.4);background:rgba(251,191,36,.1);box-shadow:0 0 28px rgba(251,191,36,.25)}\n.cv-door-icon.closed{color:var(--ok);border-color:rgba(74,222,128,.4);background:rgba(74,222,128,.1);box-shadow:0 0 22px rgba(74,222,128,.18)}\n.cv-door-icon.error{color:var(--danger);border-color:rgba(248,113,113,.4);background:rgba(248,113,113,.1);box-shadow:0 0 28px rgba(248,113,113,.25)}\n.cv-door-text{font-family:'Orbitron',monospace;font-size:26px;font-weight:700}\n.cv-alert{display:flex;align-items:center;gap:12px;padding:14px 20px;border-radius:14px;font-size:14px;font-weight:600;border-left:3px solid;margin:0 24px 20px}\n.cv-alert.ok{color:#86efac;background:rgba(74,222,128,.09);border-color:var(--ok)}\n.cv-alert.warn{color:#fde68a;background:rgba(251,191,36,.09);border-color:var(--warn)}\n.cv-alert.danger{color:#fca5a5;background:rgba(248,113,113,.09);border-color:var(--danger)}\n.cv-log-card{background:var(--card);border:1px solid var(--bord);border-radius:24px;overflow:hidden;backdrop-filter:blur(18px);box-shadow:0 4px 40px rgba(0,0,0,.6)}\n.cv-log{max-height:420px;overflow-y:auto;background:var(--inset);border-radius:14px;border:1px solid rgba(56,189,248,.07);padding:14px;margin:0 24px 24px}\n.cv-log-entry{padding:9px 0;border-bottom:1px solid rgba(56,189,248,.06);display:flex;gap:14px;align-items:baseline;font-family:'Orbitron',monospace;font-size:13px}\n.cv-log-time{color:var(--dim);min-width:72px}\n.cv-log-temp{color:var(--cold);font-size:18px;font-weight:700;min-width:65px}\n.cv-log-ok{color:var(--ok)}.cv-log-warn{color:var(--warn)}.cv-log-danger{color:var(--danger)}\n.cv-log::-webkit-scrollbar{width:4px}.cv-log::-webkit-scrollbar-track{background:transparent}.cv-log::-webkit-scrollbar-thumb{background:var(--cold3);border-radius:10px}\n</style>\n\n<div class=\"cv\">\n  <div class=\"cv-grid\">\n    <!-- ALERTA -->\n    <div class=\"cv-card\">\n      <div class=\"cv-title\"><i class=\"fa-solid fa-bell\" style=\"margin-right:8px\"></i>Alerta</div>\n      <div class=\"cv-temp-big\">\n        <div id=\"cv-tnum\" class=\"cv-temp-num\">--</div>\n        <div class=\"cv-temp-unit\">°C</div>\n      </div>\n      <div class=\"cv-body\" style=\"padding-top:0\">\n        <div class=\"cv-row\">\n          <div class=\"cv-row-label\"><i class=\"fa-solid fa-thermometer-half\"></i>Estado temperatura</div>\n          <div id=\"cv-tbadge\"><span class=\"cv-badge cv-badge-ok\"><span class=\"cv-dot\"></span>Correcta</span></div>\n        </div>\n        <div class=\"cv-row\">\n          <div class=\"cv-row-label\"><i class=\"fa-solid fa-door-closed\"></i>Estado puerta</div>\n          <div id=\"cv-door-txt\" style=\"font-size:15px;font-weight:700;color:var(--muted)\">--</div>\n        </div>\n      </div>\n      <div id=\"cv-alert\" class=\"cv-alert ok\">\n        <i id=\"cv-alert-icon\" class=\"fa-solid fa-circle-check\"></i>\n        <span id=\"cv-alert-txt\">Sistema estable.</span>\n      </div>\n    </div>\n    <!-- PUERTA -->\n    <div class=\"cv-card\">\n      <div class=\"cv-title\"><i class=\"fa-solid fa-door-open\" style=\"margin-right:8px\"></i>Puerta</div>\n      <div class=\"cv-door-display\">\n        <div id=\"cv-dicon\" class=\"cv-door-icon closed\"><i id=\"cv-dfa\" class=\"fa-solid fa-lock\"></i></div>\n        <div id=\"cv-dlabel\" class=\"cv-door-text\" style=\"color:var(--ok)\">Cerrada</div>\n        <div id=\"cv-dbadge\"><span class=\"cv-badge cv-badge-ok\"><span class=\"cv-dot\"></span>Segura</span></div>\n      </div>\n    </div>\n  </div>\n  <!-- LOG -->\n  <div class=\"cv-log-card\">\n    <div class=\"cv-title\" style=\"border-radius:0\"><i class=\"fa-solid fa-chart-line\" style=\"margin-right:8px\"></i>Monitoreo vacunas — Registro temperatura</div>\n    <div style=\"padding:18px 24px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap\">\n      <span id=\"cv-lasttemp\" style=\"font-family:'Orbitron',monospace;font-size:42px;font-weight:900;color:var(--cold)\">--</span>\n      <span style=\"color:var(--muted);font-size:16px\">°C última lectura</span>\n      <span id=\"cv-count\" style=\"margin-left:auto;font-size:12px;color:var(--dim);font-family:'Orbitron',monospace;letter-spacing:1px\">0 registros</span>\n    </div>\n    <div id=\"cv-log\" class=\"cv-log\" style=\"margin-top:14px\">\n      <div style=\"color:var(--dim);text-align:center;padding:24px;font-size:12px;letter-spacing:2px;font-family:'Orbitron',monospace\">ESPERANDO DATOS...</div>\n    </div>\n  </div>\n</div>\n\n<script>\n(function(scope){\n  var count = 0;\n\n  function setBadge(id, type, txt){\n    var el=document.getElementById(id);\n    if(!el)return;\n    el.innerHTML='<span class=\"cv-badge cv-badge-'+type+'\"><span class=\"cv-dot\"></span>'+txt+'</span>';\n  }\n\n  function setAlert(type, icon, txt){\n    var b=document.getElementById('cv-alert');\n    var i=document.getElementById('cv-alert-icon');\n    var t=document.getElementById('cv-alert-txt');\n    if(b) b.className='cv-alert '+type;\n    if(i) i.className='fa-solid '+icon;\n    if(t) t.textContent=txt;\n  }\n\n  function setDoor(state){\n    var icon=document.getElementById('cv-dicon');\n    var fa=document.getElementById('cv-dfa');\n    var lbl=document.getElementById('cv-dlabel');\n    var txt=document.getElementById('cv-door-txt');\n    if(!icon)return;\n    icon.className='cv-door-icon '+state;\n    if(state==='closed'){\n      fa.className='fa-solid fa-lock';\n      lbl.textContent='Cerrada'; lbl.style.color='var(--ok)';\n      setBadge('cv-dbadge','ok','Segura');\n      if(txt) txt.textContent='Puerta cerrada';\n      setAlert('ok','fa-circle-check','Sistema estable.');\n    } else if(state==='open'){\n      fa.className='fa-solid fa-door-open';\n      lbl.textContent='Abierta'; lbl.style.color='var(--warn)';\n      setBadge('cv-dbadge','warn','Abierta');\n      if(txt) txt.textContent='Puerta abierta';\n      setAlert('warn','fa-circle-info','Puerta abierta — revisar cadena de frío.');\n    } else if(state==='alarm'){\n      fa.className='fa-solid fa-triangle-exclamation';\n      lbl.textContent='Alarma >30s'; lbl.style.color='var(--danger)';\n      setBadge('cv-dbadge','danger','Alarma activa');\n      if(txt) txt.textContent='🚨 Abierta >30s';\n      setAlert('danger','fa-triangle-exclamation','Puerta abierta más de 30 segundos.');\n    } else {\n      fa.className='fa-solid fa-circle-exclamation';\n      lbl.textContent='Error'; lbl.style.color='var(--danger)';\n      setBadge('cv-dbadge','danger','Error');\n      if(txt) txt.textContent='Error';\n      setAlert('danger','fa-triangle-exclamation','Error en sistema de puerta.');\n    }\n  }\n\n  function addLog(temp, estado){\n    var log=document.getElementById('cv-log');\n    if(!log)return;\n    var ph=log.querySelector('[style*=\"ESPERANDO\"]');\n    if(ph) ph.remove();\n    count++;\n    var now=new Date();\n    var t=now.getHours().toString().padStart(2,'0')+':'+\n          now.getMinutes().toString().padStart(2,'0')+':'+\n          now.getSeconds().toString().padStart(2,'0');\n    var cls=estado==='ok'?'cv-log-ok':(estado==='warn'?'cv-log-warn':'cv-log-danger');\n    var etxt=estado==='ok'?'✓ Normal':(estado==='warn'?'⚠ Límite':'✗ Crítica');\n    var e=document.createElement('div');\n    e.className='cv-log-entry';\n    e.innerHTML='<span class=\"cv-log-time\">'+t+'</span>'+\n                '<span class=\"cv-log-temp\">'+temp+' °C</span>'+\n                '<span class=\"'+cls+'\">'+etxt+'</span>';\n    log.insertBefore(e,log.firstChild);\n    while(log.children.length>60) log.removeChild(log.lastChild);\n    var cEl=document.getElementById('cv-count');\n    if(cEl) cEl.textContent=count+' registro'+(count===1?'':'s');\n  }\n\n  scope.$watch('msg',function(msg){\n    if(!msg||!msg.payload) return;\n    var d=msg.payload;\n\n    if(d.Temperatura!==undefined && d.Temperatura!==null){\n      var t=Number(d.Temperatura);\n      var el=document.getElementById('cv-tnum');\n      if(el){ el.textContent=t; }\n      var last=document.getElementById('cv-lasttemp');\n      if(last) last.textContent=t;\n\n      var estado='ok';\n      if(t<2||t>8) estado='warn';\n      if(t<0||t>12) estado='danger';\n\n      var colors={ok:'var(--cold)',warn:'var(--warn)',danger:'var(--danger)'};\n      if(el) el.style.color=colors[estado];\n\n      var badgeTxt={ok:'Correcta',warn:'Límite',danger:'Crítica'};\n      setBadge('cv-tbadge',estado,badgeTxt[estado]);\n      addLog(t,estado);\n    }\n\n    if(d.MensajePuerta!==undefined){\n      var mp=String(d.MensajePuerta);\n      if(mp.includes('>30s')||mp.includes('30s')) setDoor('alarm');\n      else if(mp.toLowerCase().includes('abierta')) setDoor('open');\n      else if(mp.toLowerCase().includes('cerrada')) setDoor('closed');\n      else if(mp.toLowerCase().includes('error')) setDoor('error');\n    }\n  });\n})(scope);\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "ocultar-borde",
+        "x": 950,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    }
+]
