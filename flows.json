@@ -1771,12 +1771,12 @@
         "y": 120,
         "wires": [
             [
-                "92fdbd197d21dc36"
+                "f704a788860f98ab"
             ]
         ]
     },
     {
-        "id": "92fdbd197d21dc36",
+        "id": "f704a788860f98ab",
         "type": "debug",
         "z": "23ff2df224c26edc",
         "name": "debug 2",
@@ -1787,8 +1787,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 480,
-        "y": 120,
+        "x": 440,
+        "y": 100,
         "wires": []
     }
 ]
